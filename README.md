@@ -22,7 +22,7 @@ Issues и PR публичны. Перед публикацией проверь�
 
 ### Жалоба на нарушение авторских прав
 
-Для открытого сообщения используйте [форму DMCA](https://github.com/BitsMediaOpen/looktwice-submissions/issues/new?template=dmca.yml). Для полного уведомления с контактными данными и подписью используйте кнопку DMCA в «Профиль → Контакты» в мини-приложении LookTwice. Полное уведомление также можно отправить на `dmca@looktwice.studio`.
+Для открытого сообщения используйте [форму DMCA](https://github.com/looktwice-studio/looktwice-submissions/issues/new?template=dmca.yml). Для полного уведомления с контактными данными и подписью используйте кнопку DMCA в «Профиль → Контакты» в мини-приложении LookTwice. Полное уведомление также можно отправить на `dmca@looktwice.studio`.
 
 ## English
 
@@ -44,4 +44,4 @@ Issues and pull requests are public. Review the submission for private material,
 
 ### Copyright reports
 
-Use the [DMCA form](https://github.com/BitsMediaOpen/looktwice-submissions/issues/new?template=dmca.yml) for a public heads-up. Send a complete notice with contact details and signature through the DMCA button under Profile → Contacts in the LookTwice Mini App. You may also email it to `dmca@looktwice.studio`.
+Use the [DMCA form](https://github.com/looktwice-studio/looktwice-submissions/issues/new?template=dmca.yml) for a public heads-up. Send a complete notice with contact details and signature through the DMCA button under Profile → Contacts in the LookTwice Mini App. You may also email it to `dmca@looktwice.studio`.
