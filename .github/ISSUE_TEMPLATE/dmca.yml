@@ -1,0 +1,42 @@
+name: "Copyright report / DMCA"
+description: "Public heads-up about suspected copyright infringement in LookTwice / Публичное сообщение о возможном нарушении авторских прав"
+title: "[DMCA] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public. / Это публичное обращение.**
+
+        For a complete notice with contact details, signature or private evidence, use the DMCA button under Profile → Contacts in the LookTwice Mini App. You can also email dmca@looktwice.studio.
+
+        Полное уведомление с контактами, подписью или закрытыми доказательствами отправьте через кнопку DMCA в «Профиль → Контакты» в мини-приложении LookTwice. Также можно написать на dmca@looktwice.studio.
+
+        If the reported material is hosted on GitHub, see [GitHub’s DMCA policy](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy).
+  - type: textarea
+    id: reported-material
+    attributes:
+      label: "Reported material / Материал, на который вы жалуетесь"
+      description: "Add a public URL or identify the series, episode, and timestamp. / Укажите публичную ссылку либо сериал, серию и таймкод."
+    validations:
+      required: true
+  - type: textarea
+    id: original-work
+    attributes:
+      label: "Original work / Оригинальное произведение"
+      description: "Identify the work and add a public reference if available. / Назовите произведение и при наличии приложите публичную ссылку."
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: "Reason for the report / Причина обращения"
+      description: "Describe the relevant overlap. / Опишите, какие фрагменты совпадают."
+    validations:
+      required: true
+  - type: checkboxes
+    id: public-issue
+    attributes:
+      label: "Public visibility / Публичность"
+      options:
+        - label: "I understand this issue is public and I have removed private contact details, signatures, and evidence. / Я понимаю, что обращение публичное, и убрал(а) личные контакты, подписи и закрытые доказательства."
+          required: true
