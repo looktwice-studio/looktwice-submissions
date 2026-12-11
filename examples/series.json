@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "series": {
+    "title": "Stop Frame",
+    "language": "en",
+    "logline": "A projectionist sees tomorrow’s flood and races to close the gate.",
+    "genre": "Thriller",
+    "aspect_ratio": "9:16",
+    "cover_url": "https://media.example.com/stop-frame/cover.jpg"
+  },
+  "episodes": [
+    {
+      "id": "1",
+      "title": "The last projection",
+      "duration_sec": 35,
+      "synopsis": "Mara sees her empty town moving in a film shot tomorrow.",
+      "script": "The projector whirs. Mara: “That window is mine.”",
+      "visual_prompt": "Projection booth, blue light, tight on Mara and a film reel.",
+      "next_episode_id": "2",
+      "release_at": null,
+      "video_variants": {
+        "480p": "https://media.example.com/stop-frame/01-en-480p.mp4",
+        "720p": "https://media.example.com/stop-frame/01-en-720p.mp4",
+        "1080p": "https://media.example.com/stop-frame/01-en-1080p.mp4"
+      },
+      "video_by_lang": {
+        "ru": {
+          "480p": "https://media.example.com/stop-frame/01-ru-480p.mp4",
+          "720p": "https://media.example.com/stop-frame/01-ru-720p.mp4",
+          "1080p": "https://media.example.com/stop-frame/01-ru-1080p.mp4"
+        },
+        "en": {
+          "480p": "https://media.example.com/stop-frame/01-en-480p.mp4",
+          "720p": "https://media.example.com/stop-frame/01-en-720p.mp4",
+          "1080p": "https://media.example.com/stop-frame/01-en-1080p.mp4"
+        }
+      },
+      "subtitles": {
+        "ru": "https://media.example.com/stop-frame/01-ru.vtt",
+        "en": "https://media.example.com/stop-frame/01-en.vtt"
+      }
+    },
+    {
+      "id": "2",
+      "title": "The shutter",
+      "duration_sec": 35,
+      "synopsis": "The reel shows the floodgate opening at midnight.",
+      "script": "Mara freezes the frame and copies the gate symbol into her notebook.",
+      "visual_prompt": "Tall projector screen, close-up of the gate symbol and a pencil.",
+      "next_episode_id": "3",
+      "release_at": null,
+      "video_by_lang": {
+        "ru": {
+          "720p": "https://media.example.com/stop-frame/02-ru-720p.mp4"
+        },
+        "en": "https://media.example.com/stop-frame/02-en.mp4"
+      },
+      "subtitles": {
+        "en": "https://media.example.com/stop-frame/02-en.vtt"
+      }
+    },
+    {
+      "id": "3",
+      "title": "Two ways down",
+      "duration_sec": 35,
+      "synopsis": "Mara learns how to reach the floodgate controls.",
+      "script": "A diagram shows a stairwell and a maintenance lift. Mara takes its brass key.",
+      "visual_prompt": "Narrow hallway, red service lamp, brass key in Mara’s hand.",
+      "next_episode_id": "4",
+      "release_at": null
+    },
+    {
+      "id": "4",
+      "title": "The descent",
+      "duration_sec": 35,
+      "synopsis": "The alarm forces Mara to choose a route.",
+      "script": "An alarm rings. Water seeps beneath the stairwell door. The lift opens.",
+      "visual_prompt": "Red-lit corridor, wet threshold and lift doors on opposite sides.",
+      "next_episode_id": null,
+      "release_at": null
+    },
+    {
+      "id": "5",
+      "title": "Stairwell",
+      "duration_sec": 35,
+      "synopsis": "Mara turns on the stairwell emergency lights.",
+      "script": "Mara pulls the light switch. Painted floor numbers show the way down.",
+      "visual_prompt": "Concrete stairs with shallow water, green emergency lights.",
+      "next_episode_id": "6",
+      "release_at": "2027-01-10T16:00:00Z"
+    },
+    {
+      "id": "5.1",
+      "title": "Maintenance lift",
+      "duration_sec": 35,
+      "synopsis": "Mara stops the lift on the correct level.",
+      "script": "Mara matches the gate symbol to an unmarked button. The doors open.",
+      "visual_prompt": "Narrow lift cabin, mirrored wall and a worn panel, warm overhead light.",
+      "next_episode_id": "6.1",
+      "release_at": "2027-01-10T16:00:00Z"
+    },
+    {
+      "id": "6",
+      "title": "The lever",
+      "duration_sec": 35,
+      "synopsis": "Mara frees a jammed lever and reaches the gate.",
+      "script": "Mara pries a stone from the lever housing, then pulls the lever.",
+      "visual_prompt": "Vertical close-up on a steel lever, amber safety lamp, wet sleeve.",
+      "next_episode_id": "7",
+      "release_at": "2027-01-17T16:00:00Z"
+    },
+    {
+      "id": "6.1",
+      "title": "The inspection door",
+      "duration_sec": 35,
+      "synopsis": "A maintenance tunnel brings Mara to the gate.",
+      "script": "Mara opens the inspection door with the brass key and hears the floodgate alarm.",
+      "visual_prompt": "Blue maintenance tunnel, locked mesh door, brass key.",
+      "next_episode_id": "8",
+      "release_at": "2027-01-17T16:00:00Z"
+    },
+    {
+      "id": "7",
+      "title": "The inspection door",
+      "duration_sec": 35,
+      "synopsis": "Mara reaches the gate before midnight.",
+      "script": "Mara unlocks the inspection door. The floodgate alarm fills the chamber.",
+      "visual_prompt": "Gate chamber in cold white light, metal stairs, key still in the lock.",
+      "next_episode_id": "8",
+      "release_at": "2027-01-24T16:00:00Z"
+    },
+    {
+      "id": "8",
+      "title": "Stop frame",
+      "duration_sec": 35,
+      "synopsis": "Mara closes the floodgate and changes the last frame of the reel.",
+      "script": "Mara pulls the red stop handle. Cut to the projector as the last frame shows a dry street.",
+      "visual_prompt": "Vertical close-up of the red handle, then a still of the dry town.",
+      "next_episode_id": null,
+      "release_at": "2027-01-31T16:00:00Z"
+    }
+  ],
+  "choice": {
+    "episode_id": "4",
+    "prompt": "How does Mara reach the gate?",
+    "default_option_id": "A",
+    "options": [
+      {
+        "id": "A",
+        "label": "Take the stairs",
+        "next_episode_id": "5"
+      },
+      {
+        "id": "B",
+        "label": "Use the maintenance lift",
+        "next_episode_id": "5.1"
+      }
+    ]
+  }
+}
